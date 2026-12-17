@@ -224,8 +224,10 @@ a:hover .page-title {
 
 .journey-photo {
     width: 400px;
-    max-width: 80%;
-    height:300px
+    max-width: 90%;
+    height: 300px;
     object-fit: cover;
+    object-position: center;
     display: block;
     margin: 0 auto;
+}
