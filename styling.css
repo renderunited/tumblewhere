@@ -187,3 +187,43 @@ a:hover {
 a:hover .page-title {
     color: #496b52;
 }
+
+.trip-figure {
+    margin: 38px auto;
+    padding: 0;
+}
+
+.trip-photo {
+    display: block;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.trip-figure figcaption {
+    margin-top: 12px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.trip-note {
+    margin: 25px auto 38px;
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.trip-ending {
+    margin: 55px auto 40px;
+    max-width: 700px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.journey-photo {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
